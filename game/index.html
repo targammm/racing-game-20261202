@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Ember Ridge GP — an original top-down arcade racing game: six cars, three laps around the Cinder Loop.">
+<title>Ember Ridge GP — top-down arcade racing</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+
+<div id="hud" class="hidden">
+  <div id="hud-left">
+    <div class="hud-box"><span class="hud-label">LAP</span><span id="hud-lap">1/3</span></div>
+    <div class="hud-box"><span class="hud-label">POS</span><span id="hud-pos">P6/6</span></div>
+  </div>
+  <div id="hud-right">
+    <div class="hud-box big"><span class="hud-label">SPEED</span><span id="hud-speed">0</span><span class="hud-unit">km/h</span></div>
+    <div class="hud-box"><span class="hud-label">TIME</span><span id="hud-time">0:00.000</span></div>
+    <div class="hud-box"><span class="hud-label">BEST</span><span id="hud-best">--:--.---</span></div>
+  </div>
+  <canvas id="minimap" width="220" height="150"></canvas>
+  <div id="hud-brake">BRAKE!</div>
+  <div id="message"></div>
+</div>
+
+<div id="menu">
+  <h1>EMBER RIDGE <span>GP</span></h1>
+  <p class="tagline">Six cars. One ridge. Three laps — brake late, drift the hairpin, own the Cinder Loop.</p>
+  <div id="cars"></div>
+  <button id="start-btn">START RACE</button>
+  <p class="controls">Drive: <b>W A S D</b> or <b>Arrow keys</b> &nbsp;·&nbsp; Brake: <b>S / ↓</b> &nbsp;·&nbsp; Handbrake drift: <b>Space</b> &nbsp;·&nbsp; Restart: <b>R</b> &nbsp;·&nbsp; Mute: <b>M</b></p>
+  <p class="footnote">An original game — Ember Ridge GP. No borrowed tracks, cars, art or music.</p>
+</div>
+
+<div id="results" class="hidden">
+  <h2 id="results-title">FINISH</h2>
+  <div id="results-table"></div>
+  <button id="again-btn">RACE AGAIN</button>
+  <p class="controls">Press <b>R</b> to race again</p>
+</div>
+
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
